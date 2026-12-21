@@ -20,13 +20,14 @@ e `#blog/<slug>` para cada post.
 
 ## Fotos
 
-O site usa três fotos que ficavam na pasta do tema do WordPress
-(`wp-content/themes/<tema>/assets/images/`). Copie-as para cá com estes nomes:
+| Arquivo | Onde aparece | Formato do quadro |
+|---|---|---|
+| `assets/images/foto_janaina.jpg` | Seção "Quem está por trás", na página inicial | Vertical (4:5) |
+| `assets/images/foto_espaco_1.jpg` | Página Espaço-Tempo, à esquerda | Horizontal (16:9) |
+| `assets/images/foto_espaco_2.jpg` | Página Espaço-Tempo, à direita | Horizontal (16:9) |
 
-- `assets/images/foto_janaina.jpg` (seção "Quem está por trás", na página inicial)
-- `assets/images/foto_espaco_1.jpg` e `assets/images/foto_espaco_2.jpg` (página Espaço-Tempo)
-
-Enquanto não existirem, aparece um quadro cinza no lugar.
+Para trocar uma foto, substitua o arquivo mantendo o nome. A foto é cortada para caber no quadro,
+sempre a partir do centro. Se o arquivo não existir, aparece um quadro cinza no lugar.
 
 ## Blog
 
